@@ -39,9 +39,14 @@
             <span class="link-text">Dashboard</span>
         </a>    
 
+        <a href="{{ route('internal_chat.index') }}">
+            <i class="bi bi-chat-dots-fill"></i>
+            <span class="link-text">Chat Interno</span>
+        </a>
+
         <a href="{{ route('exibe_chatbot') }}">
             <i class="bi bi-chat-dots-fill"></i>
-            <span class="link-text">Chatbot</span>
+            <span class="link-text">chatbot?</span>
         </a>
 
     </div>
